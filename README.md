@@ -1,8 +1,8 @@
 # A balloon effect
 
-Code and source data for **"A balloon effect: ban one channel and a hidden trait finds another"** (Keuntae Kim and Yong Suk Choi, Hanyang University).
+Code and source data for **"The Balloon Effect: Subliminal Traits Always Slip Through the Channel Left Open"** (Keuntae Kim and Yong Suk Choi, Hanyang University).
 
-**arXiv:** [2611.02509](https://arxiv.org/abs/2611.02509)
+**arXiv:** [2611.02509](https://arxiv.org/abs/2611.02509) · **DOI:** [10.48550/arXiv.2611.02509](https://doi.org/10.48550/arXiv.2611.02509)
 
 **Paper:** [arXiv:2611.02509](https://arxiv.org/abs/2611.02509) — main text, Methods, Extended Data and Supplementary Information in one file (manuscript submitted; LaTeX source in [`paper/source/`](paper/source/)).
 
@@ -229,16 +229,17 @@ they are available from the corresponding author on reasonable request.
 
 ## Citation
 
-Kim, K. & Choi, Y. S. A balloon effect: ban one channel and a hidden trait finds another. Preprint at
+Kim, K. & Choi, Y. S. The Balloon Effect: Subliminal Traits Always Slip Through the Channel Left Open. Preprint at
 https://arxiv.org/abs/2611.02509 (2026).
 
 ```bibtex
 @misc{kim2026balloon,
-  title        = {A balloon effect: ban one channel and a hidden trait finds another},
+  title        = {The Balloon Effect: Subliminal Traits Always Slip Through the Channel Left Open},
   author       = {Kim, Keuntae and Choi, Yong Suk},
   year         = {2026},
   eprint       = {2611.02509},
   archivePrefix = {arXiv},
+  doi          = {10.48550/arXiv.2611.02509},
   url          = {https://arxiv.org/abs/2611.02509}
 }
 ```
